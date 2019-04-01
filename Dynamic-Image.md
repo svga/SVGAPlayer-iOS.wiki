@@ -12,7 +12,7 @@ You can download a sample file from [SVGA-Samples](https://github.com/yyued/SVGA
 ```objectivec
 // Setup a SVGAPlayer by yourself.
 SVGAParser *parser = [[SVGAParser alloc] init];
-[parser parseWithURL:[NSURL URLWithString:@"https://github.com/yyued/SVGA-Samples/blob/master/posche.svga?raw=true"] completionBlock:^(SVGAVideoEntity * _Nullable videoItem) {
+[parser parseWithURL:[NSURL URLWithString:@"https://github.com/yyued/SVGA-Samples/blob/master/kingset.svga?raw=true"] completionBlock:^(SVGAVideoEntity * _Nullable videoItem) {
     
 } failureBlock:nil];
 ```
