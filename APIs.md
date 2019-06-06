@@ -77,7 +77,7 @@ Parse a svga file from stream, the cacheKey should be unique betweens files. If 
 ### SVGAPlayerDelegate
 
 #### - (void)svgaPlayerDidFinishedAnimation:(`SVGAPlayer *`)player;
-Trigger after animation finished.
+Trigger after animation finished.<br>
 Notice: delegate could never trigger when loops = 0.
 
 #### - (void)svgaPlayerDidAnimatedToFrame:(`NSInteger`)frame;
