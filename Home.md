@@ -1,1 +1,7 @@
-Welcome to the SVGAPlayer-iOS wiki!
+Welcome to the SVGAPlayer-Android wiki!
+
+## English
+[APIs](./APIs)
+
+## 简体中文
+[APIs](./APIs.zh)
