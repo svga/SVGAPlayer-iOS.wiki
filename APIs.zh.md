@@ -1,5 +1,3 @@
-# SVGA APIs.zh
-
 SVGA Player 是一个动效播放 SDK。
 使用设计师插件将动效源文件一键导出 .svga 文件,
 即可在多平台播放。
