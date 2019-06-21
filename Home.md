@@ -4,4 +4,4 @@ Welcome to the SVGAPlayer-Android wiki!
 [APIs](./APIs)
 
 ## 简体中文
-[APIs](./APIs.zh)
+[APIs.zh](./APIs.zh)
