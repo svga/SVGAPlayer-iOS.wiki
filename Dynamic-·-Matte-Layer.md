@@ -1,5 +1,3 @@
-# SVGA Wiki List
-
 # Matte Layer
 
 You may add matte layers between elements just like this:
