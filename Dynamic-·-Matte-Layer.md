@@ -29,7 +29,7 @@ You can download a sample file from [SVGA-Samples](https://github.com/svga/SVGA-
 
 1. Draw a pureColor layer;
 2. Draw a masked shape layer;
-3. Set the masked layer as a matte for the pureColor layer 
+3. Set the masked layer as a matte for the pureColor layer;
 
 ![matteStep](https://i.imgur.com/o2gFKYK.gif)
 
