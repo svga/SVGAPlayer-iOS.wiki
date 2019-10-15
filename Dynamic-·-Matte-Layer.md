@@ -13,7 +13,7 @@ Now you can do it at SVGAPlayer V2.5.0.
 
 ## Download Sample File
 
-You can download a sample file from [SVGA-Samples](https://github.com/yyued/SVGA-Samples/blob/master/kingset.svga?raw=true) to try.
+You can download a sample file from [SVGA-Samples](https://github.com/svga/SVGA-Samples/raw/master_aep/aep/SVGAMatteDemo.aep) to try.
 
 ## Step
 
