@@ -64,6 +64,6 @@ SVGAParser *parser = [[SVGAParser alloc] init];
 
 ## ImageKey
 
-The `imageKey` is the name of element, ask your designer tell you the file name.
+The `imageKey` is the name of element, ask your designer tell you the element name.
 
 For example, the layer element name is `xck_basket`, `imageKey` is `xck_basket`. The element should always use English name, do not use Chinese or Japanese etc.
