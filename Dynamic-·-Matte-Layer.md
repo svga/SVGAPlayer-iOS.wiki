@@ -3,8 +3,9 @@
 You may add matte layers between elements just like this:
 ![rocket](https://i.imgur.com/VMuAgHm.gif)
 
-Or you may add masks above element like this:
-![FilmCamera](https://i.imgur.com/7qAGxkJ.gif)
+Or you may add masks above element like this
+![FilmCamera](https://i.imgur.com/mp5vsNW.gif)
+
 Now you can do it at SVGAPlayer V2.5.0.
 
 ## Step
